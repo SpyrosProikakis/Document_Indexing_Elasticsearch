@@ -1,0 +1,4 @@
+k_docs,run,map,P_5,P_10,P_15,P_20
+20,run_hybrid_model_es_faiss_k20.txt,0.5315,0.84,0.69,0.58,0.51
+30,run_hybrid_model_es_faiss_k30.txt,0.578,0.84,0.69,0.58,0.51
+50,run_hybrid_model_es_faiss_k50.txt,0.5951,0.84,0.69,0.58,0.51
